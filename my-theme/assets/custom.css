@@ -1,0 +1,162 @@
+/* ====================================
+   Premium Custom Styles - Gold Accent
+   ==================================== */
+
+/* --- Smooth fade-in on section entrance --- */
+.shopify-section {
+  animation: sectionFadeIn 0.6s ease-out both;
+}
+
+@keyframes sectionFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stagger animation delay for sequential sections */
+.shopify-section:nth-child(2) { animation-delay: 0.05s; }
+.shopify-section:nth-child(3) { animation-delay: 0.1s; }
+.shopify-section:nth-child(4) { animation-delay: 0.15s; }
+.shopify-section:nth-child(5) { animation-delay: 0.2s; }
+.shopify-section:nth-child(6) { animation-delay: 0.25s; }
+
+/* --- Gold accent on button hover --- */
+.button:hover,
+.button-secondary:hover {
+  box-shadow: 0 0 0 1px #C9A96E;
+  transition: box-shadow 0.3s ease;
+}
+
+/* --- Primary button with gold accent on hover --- */
+.palette-primary .button:hover,
+[class*="color-custom"] .button:hover {
+  box-shadow: 0 0 0 1px #C9A96E;
+}
+
+/* --- Subtle gold underline on link hover --- */
+a:not(.button):not(.button-secondary):not(.header-actions__action):hover {
+  text-decoration: none;
+  box-shadow: inset 0 -1px 0 #C9A96E;
+  transition: box-shadow 0.3s ease;
+}
+
+/* --- Header divider gold tone --- */
+.header__row--top {
+  border-bottom-color: #E8E8E8 !important;
+}
+
+/* --- Footer heading gold accent --- */
+.footer-content h2,
+.footer-content h3,
+.footer-content h4 {
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer-content h2::after,
+.footer-content h3::after,
+.footer-content h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 32px;
+  height: 2px;
+  background: #C9A96E;
+  border-radius: 2px;
+}
+
+/* --- Menu link hover refinement --- */
+.header-menu .menu-list__link:not([aria-haspopup]):hover {
+  color: #C9A96E !important;
+  transition: color 0.3s ease;
+}
+
+/* --- Cart bubble with gold accent --- */
+[data-bubble-style="default"] .cart-icon__bubble {
+  background: #C9A96E;
+  color: #FFFFFF;
+}
+
+/* --- Input focus with gold border --- */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #C9A96E !important;
+  box-shadow: 0 0 0 2px rgba(201, 169, 110, 0.15);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --- Price styling premium touch --- */
+.price {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* --- Section spacing refinement --- */
+.section {
+  padding-block: clamp(32px, 5vw, 64px);
+}
+
+/* --- Product card subtle lift on hover --- */
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* --- Newsletter input with gold focus --- */
+.newsletter-form__input:focus {
+  border-color: #C9A96E !important;
+  box-shadow: 0 0 0 2px rgba(201, 169, 110, 0.15);
+}
+
+/* --- Smooth scroll behavior --- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* --- Selection color with gold tint --- */
+::selection {
+  background: rgba(201, 169, 110, 0.2);
+  color: #1C1C1C;
+}
+
+/* --- Footer utilities gold divider refinement --- */
+.utilities {
+  border-top-color: #C9A96E !important;
+  opacity: 0.8;
+}
+
+/* --- Announcement bar styling --- */
+.announcement-bar {
+  font-size: 0.8125rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* --- Social links hover --- */
+.social-links a:hover svg {
+  color: #C9A96E;
+  transform: scale(1.1);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a svg {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* --- Dropdown/select refinement --- */
+.dropdown-localization__button:hover {
+  color: #C9A96E !important;
+}
